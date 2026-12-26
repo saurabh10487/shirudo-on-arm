@@ -2,7 +2,8 @@
 
 A signed security shield, loaded into a live system and proven with remote attestation, on a Raspberry Pi 4.
 
-▶️ **Video:** [Watch on YouTube](https://www.youtube.com/watch?v=T2D-7BLcwpg)
+▶️ **Video:** [Watch on YouTube] https://www.youtube.com/watch?v=T2D-7BLcwpg
+
 
 ## What this shows
 
